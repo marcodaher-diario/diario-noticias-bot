@@ -72,7 +72,7 @@ jobs:
           TEST_MODE: ${{ github.event_name == 'workflow_dispatch' && 'true' || 'false' }}
           TEST_TEMA: ${{ github.event.inputs.test_tema || '1' }}
           TEST_PUBLICAR: ${{ github.event.inputs.test_publicar || '0' }}
-        run: python run_bot.py
+        run: python -u run_bot.py
 
       - name: Commitar arquivos de controle automaticamente
         run: |
