@@ -274,3 +274,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-11-30|policial|https://s2-g1.glbimg.com/TlUH0P3LYUVCAXuw7gVmV6UBYAo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/8/HzzDqZTJS2bBLJWKSKeQ/captura-de-tela-2026-11-29-214423.png
 2026-11-30|economia|https://f.i.uol.com.br/fotografia/2026/11/27/17958210966b0a0e28e5567_1795821096_3x2_rt.jpg
 2026-11-30|politica|https://s2-g1.glbimg.com/pFppglLsTofxHchu7UKcCN-FMB4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/l/Iej2zOTmKAUTVxm9BfZQ/saveclip.app-902585866-18650555362036254-1997360603534110468-n.jpg
+2026-11-30|saude|https://s2-g1.glbimg.com/g39hBIWGYAnKOy0nZ6jDssGYB4A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/1/Ul23kQTPWlEJ924EAW4g/endometrio.png
