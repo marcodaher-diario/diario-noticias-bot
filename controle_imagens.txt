@@ -284,3 +284,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-01|politica|https://s2-g1.glbimg.com/_y84N8A11ZuKcPZRWlmVoRhsfYM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/N/hBduALQB2UaIloYK3SBA/foto-g1-2026-05-11t133323.801.png
 2026-12-01|saude|https://s2-g1.glbimg.com/z2lgC4ayEpyEKPXJR5zrXu4Zk64=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/z/inre3NQgKUIyARVu08AQ/covid-1-.jpg
 2026-12-01|tecnologia|https://s2-g1.glbimg.com/eST-fjbfVOtRL7983dWF5hu94jc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/t/xdZBW3RWeDC1x52jcijA/2026-11-24t130310z-1-lynxnpeman147-rtroptp-4-nvidia-ceo-taiwan.jpg
+2026-12-01|oportunidades|https://s2-g1.glbimg.com/f6BgV7PjhuFA9HCabY6VJUx7nek=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/j/Q/9xMKLORTaNs1x0YrZTew/whatsapp-image-2025-11-10-at-15.24.35.jpeg
