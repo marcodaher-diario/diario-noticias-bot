@@ -282,3 +282,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-01|policial|https://s2-g1.glbimg.com/HT37hp1zDsiVEaYKpSCDhGG8U10=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/Y/PzrFaoR8GUuo7YglWYRg/e1830-df2-sujo-30112026-frame-85755.jpeg
 2026-12-01|economia|https://s2-g1.glbimg.com/i14kdjNBKQlwP39I4OVzmAo7zaI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/2/m5oLPLSA6JUQGZ4Lnopw/globo-canal-4-20261130-2000-frame-90439.jpeg
 2026-12-01|politica|https://s2-g1.glbimg.com/_y84N8A11ZuKcPZRWlmVoRhsfYM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/N/hBduALQB2UaIloYK3SBA/foto-g1-2026-05-11t133323.801.png
+2026-12-01|saude|https://s2-g1.glbimg.com/z2lgC4ayEpyEKPXJR5zrXu4Zk64=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/z/inre3NQgKUIyARVu08AQ/covid-1-.jpg
