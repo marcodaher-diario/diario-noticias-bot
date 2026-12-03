@@ -128,7 +128,7 @@ AGENDA_POSTAGENS = {
     "22:00": "oportunidades"
 }
 
-JANELA_MINUTOS = 10
+JANELA_MINUTOS = 20
 ARQUIVO_CONTROLE_DIARIO = "controle_diario.txt"
 ARQUIVO_POSTS_PUBLICADOS = "posts_publicados.txt"
 
