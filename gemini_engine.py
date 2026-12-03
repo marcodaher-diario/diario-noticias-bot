@@ -4,22 +4,133 @@
 import os
 import re
 import time
+
 from google import genai
-from google.api_core import exceptions
+from google.genai import types
 
 
 class GeminiEngine:
 
     def __init__(self):
         api_key = os.getenv("GEMINI_API_KEY")
-        self.client = genai.Client(api_key=api_key)
 
-        # Estratégia de Fallback: 3 Modelos em 3 Ciclos
+        if not api_key:
+            raise ValueError(
+                "A variável GEMINI_API_KEY não foi configurada."
+            )
+
+        # Timeout máximo de 30 segundos por chamada à API.
+        http_options = types.HttpOptions(
+            timeout=30_000,
+            # Uma chamada HTTP por tentativa do nosso gerenciador.
+            # Evita que o SDK faça novas tentativas escondidas.
+            retry_options=types.HttpRetryOptions(attempts=1)
+        )
+        self.client = genai.Client(
+            api_key=api_key,
+            http_options=http_options
+        )
+
+        # Cada ciclo faz uma tentativa por modelo.
+        # Três ciclos = até três tentativas por modelo.
         self.modelos_fallback = [
-            "gemini-3.8-flash",
             "gemini-3.5-flash",
-            "gemini-2.5-pro"
+            "gemini-3.5-flash-lite",
+            "gemini-2.5-flash",
+            "gemini-3.8-flash",
+            "gemini-3.1-flash-lite"
         ]
+
+        self.max_ciclos = 3
+        self.intervalo_recuperacao = 30
+
+    @staticmethod
+    def _detectar_codigo_erro(erro):
+        """Obtém o código HTTP quando a biblioteca o disponibiliza."""
+        for atributo in ("code", "status_code"):
+            valor = getattr(erro, atributo, None)
+            if callable(valor):
+                try:
+                    valor = valor()
+                except Exception:
+                    valor = None
+            if isinstance(valor, int):
+                return valor
+
+        resposta_http = getattr(erro, "response", None)
+        codigo = getattr(resposta_http, "status_code", None)
+        if isinstance(codigo, int):
+            return codigo
+
+        mensagem = str(erro)
+        encontrado = re.search(
+            r"(?<!\\d)(400|401|403|404|408|429|500|502|503|504)(?!\\d)",
+            mensagem
+        )
+        return int(encontrado.group(1)) if encontrado else None
+
+    @classmethod
+    def _classificar_erro(cls, erro):
+        """
+        Retorna:
+        - permanente: modelo inválido/inexistente ou incompatível;
+        - autenticacao: chave/permissão, não adianta alternar modelos;
+        - temporario: cota, sobrecarga, timeout ou falha transitória;
+        - outro: erro não classificado.
+        """
+        codigo = cls._detectar_codigo_erro(erro)
+        mensagem = str(erro).lower()
+
+        termos_modelo_invalido = (
+            "model not found",
+            "model is not found",
+            "not found for api version",
+            "no longer available",
+            "is not supported",
+            "unsupported model",
+            "invalid model",
+            "model does not exist",
+            "model incompat",
+            "does not support generatecontent"
+        )
+
+        if codigo == 404 or "not_found" in mensagem:
+            return "permanente"
+
+        if any(termo in mensagem for termo in termos_modelo_invalido):
+            return "permanente"
+
+        if codigo in (401, 403):
+            return "autenticacao"
+
+        if any(termo in mensagem for termo in (
+            "api key not valid",
+            "invalid api key",
+            "unauthenticated",
+            "permission_denied",
+            "permission denied"
+        )):
+            return "autenticacao"
+
+        if codigo in (408, 429, 500, 502, 503, 504):
+            return "temporario"
+
+        if any(termo in mensagem for termo in (
+            "timeout",
+            "timed out",
+            "deadline_exceeded",
+            "deadline exceeded",
+            "resource_exhausted",
+            "rate limit",
+            "too many requests",
+            "unavailable",
+            "connection reset",
+            "connection error",
+            "temporarily"
+        )):
+            return "temporario"
+
+        return "outro"
 
     def _limpar_e_formatar_markdown(self, texto):
         """
@@ -252,65 +363,121 @@ A matéria deve transmitir credibilidade, clareza, profissionalismo e responsabi
 
     def _executar_com_resiliencia(self, prompt):
         """
-        Lógica de 9 tentativas (3 ciclos x 3 modelos)
-        sem alterar os prompts originais.
+        Alternância inteligente:
+        - 5 modelos em ordem de prioridade;
+        - uma tentativa por modelo em cada ciclo;
+        - até 3 ciclos (máximo de 3 tentativas por modelo);
+        - modelos com erro permanente são ignorados nos ciclos seguintes;
+        - após uma rodada completa sem sucesso, aguarda 30 segundos.
+        O timeout individual da chamada é configurado no cliente para 30 s.
         """
 
-        tentativa_total = 1
+        modelos_desativados = set()
+        tentativa_total = 0
 
-        for ciclo in range(1, 4):
+        for ciclo in range(1, self.max_ciclos + 1):
+            houve_modelo_tentado = False
+
+            print(
+                f"=== CICLO {ciclo}/{self.max_ciclos} "
+                "DE GERAÇÃO GEMINI ==="
+            )
 
             for modelo in self.modelos_fallback:
+                if modelo in modelos_desativados:
+                    print(
+                        f"⏭️ Modelo {modelo} ignorado: "
+                        "indisponibilidade permanente nesta execução."
+                    )
+                    continue
+
+                houve_modelo_tentado = True
+                tentativa_total += 1
+
+                print(
+                    f"Tentativa {tentativa_total} | "
+                    f"Ciclo {ciclo}/{self.max_ciclos} | "
+                    f"Modelo: {modelo}"
+                )
 
                 try:
-                    print(
-                        f"Tentativa {tentativa_total}/9 | "
-                        f"Ciclo {ciclo} | Usando: {modelo}"
-                    )
-
                     response = self.client.models.generate_content(
                         model=modelo,
                         contents=prompt
                     )
 
-                    if (
-                        response
-                        and hasattr(response, 'text')
-                        and response.text
-                    ):
-                        return response.text
+                    texto = getattr(response, "text", None)
 
-                except Exception as e:
-
-                    erro_msg = str(e).upper()
-
-                    # Identifica erros de indisponibilidade, timeout ou cota.
-                    if any(
-                        x in erro_msg
-                        for x in [
-                            "503",
-                            "UNAVAILABLE",
-                            "DEADLINE",
-                            "429",
-                            "QUOTA"
-                        ]
-                    ):
-
+                    if isinstance(texto, str) and texto.strip():
                         print(
-                            f"⚠️ Modelo {modelo} indisponível "
-                            "ou lotado. Pulando para o próximo..."
+                            f"✅ Modelo {modelo} respondeu "
+                            "com conteúdo válido."
+                        )
+                        return texto.strip()
+
+                    print(
+                        f"⚠️ Modelo {modelo} retornou resposta vazia. "
+                        "Alternando para o próximo modelo."
+                    )
+
+                except Exception as erro:
+                    classificacao = self._classificar_erro(erro)
+
+                    if classificacao == "permanente":
+                        modelos_desativados.add(modelo)
+                        print(
+                            f"⛔ Modelo {modelo} desativado nesta execução. "
+                            f"Erro permanente: {erro}"
                         )
 
-                        time.sleep(5)
+                    elif classificacao == "autenticacao":
+                        print(
+                            "❌ Erro de autenticação/permissão na API Gemini. "
+                            "Interrompendo as tentativas: "
+                            f"{erro}"
+                        )
+                        raise RuntimeError(
+                            "Falha de autenticação ou permissão na API Gemini."
+                        ) from erro
+
+                    elif classificacao == "temporario":
+                        print(
+                            f"⚠️ Falha temporária no modelo {modelo}: "
+                            f"{erro}. Será tentado novamente em outro ciclo."
+                        )
 
                     else:
-
                         print(
-                            f"❌ Erro crítico no modelo {modelo}: {e}"
+                            f"⚠️ Erro não classificado no modelo {modelo}: "
+                            f"{erro}. Alternando para o próximo modelo."
                         )
 
-                tentativa_total += 1
+            if ciclo < self.max_ciclos:
+                if not houve_modelo_tentado:
+                    print(
+                        "❌ Todos os modelos foram desativados por erros "
+                        "permanentes. Não há motivo para reiniciar os ciclos."
+                    )
+                    break
 
+                if len(modelos_desativados) == len(self.modelos_fallback):
+                    print(
+                        "❌ Todos os modelos apresentaram erros permanentes. "
+                        "Encerrando a geração."
+                    )
+                    break
+
+                print(
+                    f"⏳ Todos os modelos disponíveis falharam no ciclo "
+                    f"{ciclo}. Aguardando "
+                    f"{self.intervalo_recuperacao} segundos antes de reiniciar."
+                )
+                time.sleep(self.intervalo_recuperacao)
+
+        print(
+            "❌ Não foi possível gerar conteúdo após "
+            f"{self.max_ciclos} ciclos. Nenhum conteúdo será retornado."
+        )
         return None
 
     def gerar_query_visual(self, titulo, resumo):
