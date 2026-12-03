@@ -288,3 +288,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-01|policial|https://s2-g1.glbimg.com/BeJoRE40bSIYyKG-unu5CZ6kadE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/4/OYeVIsQUCueRjX4cb9qQ/73971786-1004.webp
 2026-12-01|oportunidades|https://s2-g1.glbimg.com/Qpi9oqkHpiMSAy-_chkcy836600=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/0/RH7VCGSFyBVgnz5URHuw/estagio.jpg
 2026-12-02|saude|https://s2-g1.glbimg.com/BjocVnsXXeNnIQbG4LZmqA9GpQ0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/T/WFKfHgSzajBSgseO87tA/cbddf7b2-238f-42a6-9a9e-ff91dc4d78b9.jpg
+2026-12-03|economia|https://s2-g1.glbimg.com/FbtRYQj0iOTXwyPmLvsSww9YYBQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/S/uijSjgRYiZheCX3lM2BQ/globo-canal-4-20261202-2000-frame-2737.jpeg
