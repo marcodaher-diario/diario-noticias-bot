@@ -291,3 +291,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-03|economia|https://s2-g1.glbimg.com/FbtRYQj0iOTXwyPmLvsSww9YYBQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/S/uijSjgRYiZheCX3lM2BQ/globo-canal-4-20261202-2000-frame-2737.jpeg
 2026-12-03|politica|https://s2-g1.glbimg.com/Rz-8UoUNHdfgAo4s9YKMcKyGGzc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/S/YXCIODQByGb2mSAHVotw/camara-de-florianopolis.jpeg
 2026-12-03|economia|https://s2-g1.glbimg.com/NKLrQOdD5rH3c8fU1QXgiJEKhp4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/d/ROcnQBQpyLgryAivFVLg/captura-de-tela-2026-06-07-213029.jpg
+2026-12-03|saude|https://s2-g1.glbimg.com/puPym02x8KTnO4K7JZYhz5kp1Ds=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/l/SmZfPlSgKBDXbi1E2P4A/tce1.jpg
