@@ -296,3 +296,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-03|economia|https://s2-g1.glbimg.com/cJmVIAkU_hexUH_rju7XyB12Zdc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/e/SzTSiQTEyfILB2HgrPng/dea60700-edf1-11f1-a497-7300d6c09caa.jpg
 2026-12-03|politica|https://s2-g1.glbimg.com/go9GoEa9MKJRliYoTD5e48-3vCE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/b/3GAgGLTHuRObj9zxiutg/design-sem-nome-2026-12-03t073808.907.jpg
 2026-12-03|saude|https://s2-g1.glbimg.com/vK-e_omhvhj-NCJrWLT7tZHlnnk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/Z/BdAt7CQZGAVT3ZsExTAw/design-sem-nome-2026-12-02t151115.727.png
+2026-12-03|tecnologia|https://s2-g1.glbimg.com/CT4OfRi3NNElaZ678gtF9D8Mn-o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/9/sDuvoeRRmhBqUjDC2HSA/2026-12-01t232759z-1215842271-rc2bzoauzrg0-rtrmadp-3-people-warren-buffett.jpg
