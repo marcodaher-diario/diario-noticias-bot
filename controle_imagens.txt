@@ -298,3 +298,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-03|saude|https://s2-g1.glbimg.com/vK-e_omhvhj-NCJrWLT7tZHlnnk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/Z/BdAt7CQZGAVT3ZsExTAw/design-sem-nome-2026-12-02t151115.727.png
 2026-12-03|tecnologia|https://s2-g1.glbimg.com/CT4OfRi3NNElaZ678gtF9D8Mn-o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/9/sDuvoeRRmhBqUjDC2HSA/2026-12-01t232759z-1215842271-rc2bzoauzrg0-rtrmadp-3-people-warren-buffett.jpg
 2026-12-03|oportunidades|https://s2-g1.glbimg.com/kWillkXAp27uY1BbYXKS2rogMro=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/Z/j/6DMd4jRsymGuW11ADPwg/phc-8734.jpg
+2026-12-03|tecnologia|https://s2-g1.glbimg.com/jwR05MirddZvHRoULVuxRjrLmXM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/R/wkN0NxTzOt1aa7WLk76g/2026-12-03t162030z-1078411527-rc2f0pahr3kg-rtrmadp-3-nvidia-ceo-congress.jpg
