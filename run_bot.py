@@ -128,7 +128,7 @@ AGENDA_POSTAGENS = {
     "22:00": "oportunidades"
 }
 
-JANELA_MINUTOS = 30
+JANELA_MINUTOS = 60
 ARQUIVO_CONTROLE_DIARIO = "controle_diario.txt"
 ARQUIVO_POSTS_PUBLICADOS = "posts_publicados.txt"
 
@@ -151,44 +151,6 @@ def dentro_da_janela(min_atual, min_agenda):
 
     return 0 <= diferenca <= JANELA_MINUTOS
 
-
-def obter_publicacoes_pendentes(agora, horas_retroativas=48):
-    """Localiza o horário vencido mais antigo ainda não publicado.
-
-    A busca retroativa limitada a 48 horas acompanha a janela máxima
-    utilizada pela busca de notícias RSS, evitando acumular pautas muito antigas.
-    """
-
-    inicio_busca = agora - timedelta(hours=horas_retroativas)
-    data_cursor = inicio_busca.date()
-    pendentes = []
-
-    while data_cursor <= agora.date():
-        data_str = data_cursor.strftime("%Y-%m-%d")
-
-        for horario_agenda, tema in AGENDA_POSTAGENS.items():
-            data_hora_agenda = datetime.strptime(
-                f"{data_str} {horario_agenda}",
-                "%Y-%m-%d %H:%M"
-            )
-
-            if not (inicio_busca <= data_hora_agenda <= agora):
-                continue
-
-            if ja_postou(data_str, horario_agenda):
-                continue
-
-            pendentes.append((
-                data_hora_agenda,
-                data_str,
-                horario_agenda,
-                tema
-            ))
-
-        data_cursor += timedelta(days=1)
-
-    pendentes.sort(key=lambda item: item[0])
-    return [item[1:] for item in pendentes]
 
 
 # ==========================================================
@@ -1194,61 +1156,60 @@ if __name__ == "__main__":
 
         raise SystemExit(0)
 
-
     agora = obter_horario_brasilia()
 
     print("Bot iniciado:", agora)
     print("Horário atual de Brasília:", agora)
 
-    pendencias = obter_publicacoes_pendentes(agora)
+    data_atual = agora.strftime("%Y-%m-%d")
+    minutos_atuais = agora.hour * 60 + agora.minute
 
-    if not pendencias:
-        print(
-            "Nenhuma publicação pendente nas últimas 48 horas "
-            "ou todos os horários desse período já foram publicados."
-        )
-        raise SystemExit(0)
-
-    noticia = None
-    data_publicacao = None
     horario_escolhido = None
     tema_escolhido = None
 
-    # Examina as pendências da mais antiga para a mais recente.
-    # Se não houver notícia adequada para uma editoria, tenta a próxima,
-    # sem marcar o horário anterior como publicado.
-    for pendencia in pendencias:
-        data_teste, horario_teste, tema_teste = pendencia
+    # Verifica somente os horários programados para hoje.
+    # Não recupera horários de dias anteriores.
+    for horario_agenda, tema in AGENDA_POSTAGENS.items():
 
-        print("Verificando pendência:", data_teste, horario_teste, tema_teste)
+        minutos_agenda = horario_para_minutos(horario_agenda)
 
-        noticia_encontrada = buscar_noticia(tema_teste)
-
-        if noticia_encontrada:
-            data_publicacao = data_teste
-            horario_escolhido = horario_teste
-            tema_escolhido = tema_teste
-            noticia = noticia_encontrada
+        if dentro_da_janela(minutos_atuais, minutos_agenda):
+            horario_escolhido = horario_agenda
+            tema_escolhido = tema
             break
 
+    if not horario_escolhido:
         print(
-            f"Sem notícia adequada para {tema_teste}. "
-            "Essa pendência continuará aberta; verificando a próxima."
-        )
-
-    if not noticia:
-        print(
-            "Nenhuma notícia adequada encontrada para as editorias "
-            "que possuem publicações pendentes. Nada foi marcado como publicado."
+            "Nenhum horário de publicação dentro da janela "
+            "de tolerância de 60 minutos. Aguardando a próxima agenda."
         )
         raise SystemExit(0)
 
-    print("Data da agenda selecionada:", data_publicacao)
+    print("Data da agenda:", data_atual)
     print("Horário da agenda:", horario_escolhido)
     print("Editoria selecionada:", tema_escolhido)
-    print("Publicação pendente identificada; tentando recuperar o horário perdido.")
 
-    # Publica exatamente a notícia que foi selecionada acima.
+    # Impede que várias execuções do GitHub publiquem
+    # novamente o mesmo horário depois de uma publicação bem-sucedida.
+    if ja_postou(data_atual, horario_escolhido):
+        print(
+            "Este horário já teve uma publicação concluída. "
+            "Nenhuma nova postagem será realizada."
+        )
+        raise SystemExit(0)
+
+    # Busca uma notícia atual para a editoria programada.
+    noticia = buscar_noticia(tema_escolhido)
+
+    if not noticia:
+        print(
+            "Nenhuma notícia adequada encontrada. "
+            "O horário não será registrado como publicado. "
+            "Uma nova execução dentro da janela poderá tentar novamente."
+        )
+        raise SystemExit(0)
+
+    # Publica exatamente a notícia selecionada.
     noticia_publicada = executar_modo_teste(
         tema_escolhido,
         True,
@@ -1256,12 +1217,15 @@ if __name__ == "__main__":
     )
 
     if not noticia_publicada:
-        print("A publicação não foi concluída. Controle não atualizado.")
+        print(
+            "A publicação não foi concluída. "
+            "O horário não será registrado como publicado."
+        )
         raise SystemExit(1)
 
-    # Registra a data e o horário originais da agenda recuperada.
+    # Registra o horário somente depois da publicação bem-sucedida.
     registrar_postagem(
-        data_publicacao,
+        data_atual,
         horario_escolhido
     )
 
