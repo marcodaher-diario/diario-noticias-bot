@@ -308,3 +308,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-04|economia|https://images.pexels.com/photos/30773222/pexels-photo-30773222.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
 2026-12-04|saude|https://s2-g1.glbimg.com/kaeNCDWboiHVm_GEayx_jEiouTY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/U/WHlCyuRtAAzJIIJGC0ag/vlcsnap-2026-12-02-20h03m23s598.png
 2026-12-04|tecnologia|https://s2-g1.glbimg.com/forRN9rlDUcHB84ldaIR1uG_j_k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/v/uqe9eHQWqGuB30Id6gmg/2026-09-29t201800z-1438856549-rc28tna5x2sz-rtrmadp-3-usa-trump.jpg
+2026-12-04|oportunidades|https://s2-g1.glbimg.com/xCbdyK3gjnAc_PnXzd55CTQf-tc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/p/2/U6C2giSXi0dtcmj2j4UQ/alunos-colegio-militar-paraiba.jpeg
