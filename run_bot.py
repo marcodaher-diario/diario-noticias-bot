@@ -978,7 +978,8 @@ def executar_modo_teste(
 
     # Impede que uma falha do Gemini avance para imagens, HTML ou SEO.
     # Sem uma matéria válida, a notícia não pode ser publicada nem
-    # registrada como concluída; a pendência continuará disponível.
+    # registrada como concluída. Uma nova execução dentro da janela
+    # de tolerância poderá tentar novamente.
     if not isinstance(texto_ia, str) or not texto_ia.strip():
         print(
             "ERRO: o Gemini não retornou uma matéria válida. "
