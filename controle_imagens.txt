@@ -313,3 +313,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-04|economia|https://s2-g1.glbimg.com/a501wPSz4ZYqxxqBlZUHYkk3p84=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/f/nuHhELRfSyix1T2NA5Dg/whatsapp-image-2026-12-04-at-18.50.02.jpeg
 2026-12-05|economia|https://s2-g1.glbimg.com/T_1F22JMM1hz_7urneGTwuxkgB4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/v/qHXtZNRqqx3XBARXR6Xw/globo-canal-4-20261204-2000-frame-91768.jpeg
 2026-12-05|oportunidades|https://s2-g1.glbimg.com/md0qOO85R8DF7tXFpCPHXvCeBUw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/t/mf7BAOSluAFa1KLJ3zsA/concurso-cau-2.jpg
+2026-12-05|politica|https://s2-g1.glbimg.com/r9tsERYDSrI7nw8BeEnjPyVOGv0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/k/dYamKmROi71MEn4Cw1Xg/montagem-horizontal-1280x720px-4-.jpg
