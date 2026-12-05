@@ -4,7 +4,6 @@ name: Bot Diario de Noticias
 on:
   schedule:
     - cron: '7,22,37,52 * * * *'
-      timezone: 'America/Sao_Paulo'
 
   workflow_dispatch:
     inputs:
