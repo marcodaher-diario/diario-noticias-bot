@@ -318,3 +318,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-05|saude|https://s2-g1.glbimg.com/J-Z0sXFK-SkKvHiVoBqI2IUIwbc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/2/8/UxHN1DQ46PZw6Aue1pPg/testagem-covid-em-sao-carlos.jpeg
 2026-12-05|tecnologia|https://s2-g1.glbimg.com/zDXD6vz0ccHXdgpOe7YK_FZfnjo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/f/swBl6nTq6uCMTSeBiNMQ/selo-milei-chapeu.jpg
 2026-12-05|oportunidades|https://s2-g1.glbimg.com/VXserF4PPQulv1nxZcPj85rNdmg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/w/OfARACRU2eMvN2k1JUCg/sala-semtepi.jpeg
+2026-12-05|policial|https://s2-g1.glbimg.com/clfgfCNeZDQQrsgk2HdFDo0vOEY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/X/zqnsvFT0eP2RdatPAAhA/whatsapp-image-2026-12-04-at-14.49.55.jpg
