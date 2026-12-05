@@ -316,3 +316,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-05|politica|https://s2-g1.glbimg.com/r9tsERYDSrI7nw8BeEnjPyVOGv0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/k/dYamKmROi71MEn4Cw1Xg/montagem-horizontal-1280x720px-4-.jpg
 2026-12-05|saude|https://images.pexels.com/photos/30773222/pexels-photo-30773222.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
 2026-12-05|saude|https://s2-g1.glbimg.com/J-Z0sXFK-SkKvHiVoBqI2IUIwbc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/2/8/UxHN1DQ46PZw6Aue1pPg/testagem-covid-em-sao-carlos.jpeg
+2026-12-05|tecnologia|https://s2-g1.glbimg.com/zDXD6vz0ccHXdgpOe7YK_FZfnjo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/f/swBl6nTq6uCMTSeBiNMQ/selo-milei-chapeu.jpg
