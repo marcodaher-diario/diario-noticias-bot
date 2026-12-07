@@ -328,3 +328,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-07|economia|https://s2-g1.glbimg.com/2rIaQ2wiBqrOP0Obgn3HFFYXJug=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/b/A8IGA6SdAAIsLKWtdgOg/imagem-destaque-g1-dinheiro.png
 2026-12-07|politica|https://s2-g1.glbimg.com/eSV_s60rwzzr-mpTvqyGi-75GlI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/7/eBBnvIScAUTZE5zzJEYA/whatsapp-image-2026-12-07-at-14.05.03.jpeg
 2026-12-07|saude|https://s2-g1.glbimg.com/b-RB9JdcdcMSJt8RU56I52FrnEs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/7/ta1eAbSfi5w2XAC4Qz5Q/prf-erastinho-1-capa.jpg
+2026-12-07|tecnologia|https://s2-g1.glbimg.com/aqzQF_9mr37KDNpkfHq9Wh1AGu8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/U/AADqlOR4S9IPWx3wMq8Q/imagem-principal-02-g1-pegn-open-ai-conteudo-01.jpg
