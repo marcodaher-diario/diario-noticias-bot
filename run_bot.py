@@ -4,7 +4,7 @@
 import os
 import re
 import feedparser
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 from email.utils import parsedate_to_datetime
@@ -119,13 +119,15 @@ def extrair_imagem_noticia(entry):
 # CONFIGURAÇÃO
 # ==========================================================
 
+# Todos os horários abaixo estão em UTC.
+# Correspondem aos horários de Brasília acrescidos de 3 horas.
 AGENDA_POSTAGENS = {
-    "07:00": "policial",
-    "10:00": "economia",
-    "13:00": "politica",
-    "16:00": "saude",
-    "19:00": "tecnologia",
-    "22:00": "oportunidades"
+    "10:00": "policial",
+    "13:00": "economia",
+    "16:00": "politica",
+    "19:00": "saude",
+    "22:00": "tecnologia",
+    "01:00": "oportunidades"
 }
 
 JANELA_MINUTOS = 60
@@ -137,8 +139,8 @@ ARQUIVO_POSTS_PUBLICADOS = "posts_publicados.txt"
 # UTILIDADES DE TEMPO
 # ==========================================================
 
-def obter_horario_brasilia():
-    return datetime.utcnow() - timedelta(hours=3)
+def obter_horario_utc():
+    return datetime.now(timezone.utc)
 
 
 def horario_para_minutos(hhmm):
@@ -1157,10 +1159,10 @@ if __name__ == "__main__":
 
         raise SystemExit(0)
 
-    agora = obter_horario_brasilia()
+    agora = obter_horario_utc()
 
     print("Bot iniciado:", agora)
-    print("Horário atual de Brasília:", agora)
+    print("Horário atual UTC:", agora)
 
     data_atual = agora.strftime("%Y-%m-%d")
     minutos_atuais = agora.hour * 60 + agora.minute
