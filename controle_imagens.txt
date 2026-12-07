@@ -325,3 +325,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-06|tecnologia|https://s2-g1.glbimg.com/cDcbv5rWFEpP63KOm0meLGG2zS0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/I/hQSfMcQsSy6YZSZ52j6A/pexels-wadimoo-17926688.jpg
 2026-12-06|oportunidades|https://s2-g1.glbimg.com/rsOLDAQNx7JlComEONMlyjEEHKQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/t/jWtetASomfMirIn70kCg/sgfdthbghkm.png
 2026-12-07|policial|https://s2-g1.glbimg.com/XCOL8OwJL0N4HearaIsZ_l9x9uQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/E/RC2fPtQDKYbAKXzZhu0w/prisao-absolvido.jpg
+2026-12-07|economia|https://s2-g1.glbimg.com/2rIaQ2wiBqrOP0Obgn3HFFYXJug=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/b/A8IGA6SdAAIsLKWtdgOg/imagem-destaque-g1-dinheiro.png
