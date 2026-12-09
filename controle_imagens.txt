@@ -337,3 +337,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-09|saude|https://images.pexels.com/photos/11702318/pexels-photo-11702318.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
 2026-12-09|tecnologia|https://s2-g1.glbimg.com/vfWbdXFAdXN7ilxBpf6PWGhfh0w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/8/DHYAUnTMynamnXBWWz9Q/globo-canal-4-20261208-2000-frame-79120.jpeg
 2026-12-09|oportunidades|https://s2-g1.glbimg.com/9P2ysLbZSO4t8Zpf2Mu1EE3oTRU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/4/fIIoWdSgehIgqWjRAmcw/converted-1-37-.jpg
+2026-12-09|tecnologia|https://s2-g1.glbimg.com/F-I3bJMdcZZKood5Vu8NtoJkh10=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/w/PA8oqPTLyWI8NFGXr81A/padrao-foto-g1-goias-michely-loures-26-.png
