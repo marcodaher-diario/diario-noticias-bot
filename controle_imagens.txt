@@ -346,3 +346,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-11|tecnologia|https://s2-g1.glbimg.com/H6MMhEJClyH-S52Lx7v_qFuH6mc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/G/rGYJqlSdS84FlghU4OBQ/imagem-cortada-70-.jpg
 2026-12-11|oportunidades|https://s2-g1.glbimg.com/euPmNhEDtB8KA3JOddi0IbAFORo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/0/Az1m8QQmab1tXwknX8UQ/molduras-g1-rp-13-.png
 2026-12-11|policial|https://s2-g1.glbimg.com/TPTjM6PGsbpZ52UNkpDi5h18z3w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/A/b6dZUESEq7SGbTlAjqZQ/furto-trilhos-ceara.jpg
+2026-12-11|economia|https://s2-g1.glbimg.com/hEorMc6b4zL7txWXRk9KTZT9g5g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/G/I/LBifS8SoyIDywGJXmt4w/fta20250306036.jpg
