@@ -122,15 +122,15 @@ def extrair_imagem_noticia(entry):
 # Todos os horários abaixo estão em UTC.
 # Correspondem aos horários de Brasília acrescidos de 3 horas.
 AGENDA_POSTAGENS = {
-    "10:00": "policial",
-    "13:00": "economia",
-    "16:00": "politica",
-    "19:00": "saude",
-    "22:00": "tecnologia",
-    "01:00": "oportunidades"
+    "09:30": "policial",
+    "12:30": "economia",
+    "15:30": "politica",
+    "18:30": "saude",
+    "21:30": "tecnologia",
+    "23:30": "oportunidades"
 }
 
-JANELA_MINUTOS = 60
+JANELA_MINUTOS = 90
 ARQUIVO_CONTROLE_DIARIO = "controle_diario.txt"
 ARQUIVO_POSTS_PUBLICADOS = "posts_publicados.txt"
 
