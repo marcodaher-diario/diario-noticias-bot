@@ -344,3 +344,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-11|politica|https://s2-g1.glbimg.com/cVK1tBxH86BVcrHeDm3gTFTTQM8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/o/lLf2O5R3eFgYRG7PMZ6g/861985069-18645323215008898-5650579840747368654-n.jpg
 2026-12-11|saude|https://s2-g1.glbimg.com/HWI9XfTKUwMV2dLqlGappyNQDx0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/X/fSfNSqTwyf8eNd6kwfOA/design-sem-nome.png
 2026-12-11|tecnologia|https://s2-g1.glbimg.com/H6MMhEJClyH-S52Lx7v_qFuH6mc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/G/rGYJqlSdS84FlghU4OBQ/imagem-cortada-70-.jpg
+2026-12-11|oportunidades|https://s2-g1.glbimg.com/euPmNhEDtB8KA3JOddi0IbAFORo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/0/Az1m8QQmab1tXwknX8UQ/molduras-g1-rp-13-.png
