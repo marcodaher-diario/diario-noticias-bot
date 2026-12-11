@@ -342,3 +342,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-11|policial|https://s2-g1.glbimg.com/sBfe9qLH_Zws3ZDj4IJ9nPbcT08=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/E/A/LUTvmIT0y8EaBpAcYdTA/g1-bruno-nv.jpg
 2026-12-11|economia|https://f.i.uol.com.br/fotografia/2026/12/10/17969429176b1b2c458d89a_1796942917_3x2_rt.jpg
 2026-12-11|politica|https://s2-g1.glbimg.com/cVK1tBxH86BVcrHeDm3gTFTTQM8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/o/lLf2O5R3eFgYRG7PMZ6g/861985069-18645323215008898-5650579840747368654-n.jpg
+2026-12-11|saude|https://s2-g1.glbimg.com/HWI9XfTKUwMV2dLqlGappyNQDx0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/X/fSfNSqTwyf8eNd6kwfOA/design-sem-nome.png
