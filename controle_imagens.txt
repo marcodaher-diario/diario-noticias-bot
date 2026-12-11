@@ -339,3 +339,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-09|oportunidades|https://s2-g1.glbimg.com/9P2ysLbZSO4t8Zpf2Mu1EE3oTRU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/4/fIIoWdSgehIgqWjRAmcw/converted-1-37-.jpg
 2026-12-09|tecnologia|https://s2-g1.glbimg.com/F-I3bJMdcZZKood5Vu8NtoJkh10=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/w/PA8oqPTLyWI8NFGXr81A/padrao-foto-g1-goias-michely-loures-26-.png
 2026-12-10|policial|https://s2-g1.glbimg.com/UI4V8k_XE9LCLZ0Rz9muZzBqIAc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/P/iwHYBiTByhzwlKq2dQlA/morte12.jpeg
+2026-12-11|policial|https://s2-g1.glbimg.com/sBfe9qLH_Zws3ZDj4IJ9nPbcT08=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/E/A/LUTvmIT0y8EaBpAcYdTA/g1-bruno-nv.jpg
