@@ -351,3 +351,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-11|saude|https://s2-g1.glbimg.com/Bbugr9__WUkJv-hRrby2MAbMD2k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/a/7oG97XSb2R5AD5hmAjaA/natal-1-.png
 2026-12-12|policial|https://s2-g1.glbimg.com/at9OZxP_GKMRw9nqgGFk4TqpcUI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/0/FOfi83Q4qta8qtK206YQ/g1-pr-2026-11-18t171716.796.jpg
 2026-12-12|policial|https://s2-g1.glbimg.com/KwJKOWmpTHrxnZBfeTdvC58PQQQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/2/xx3q8ZRzOYfp0AzjYQTA/design-sem-nome-89-.png
+2026-12-12|economia|https://s2-g1.glbimg.com/ONZD8hURz0blVIAN2nEZ8XQS2xg=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s03.video.glbimg.com/deo/vi/26/06/15330626
