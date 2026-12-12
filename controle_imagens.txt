@@ -349,3 +349,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-11|economia|https://s2-g1.glbimg.com/hEorMc6b4zL7txWXRk9KTZT9g5g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/G/I/LBifS8SoyIDywGJXmt4w/fta20250306036.jpg
 2026-12-11|politica|https://s2-g1.glbimg.com/6OUgMleKzqz3uxPMwz9Ms-ywnI4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/v/hlnWZaTAA7CFW6kFnh2Q/camara-ajuste-fiscal-20261211-1000-frame-67624.jpeg
 2026-12-11|saude|https://s2-g1.glbimg.com/Bbugr9__WUkJv-hRrby2MAbMD2k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/a/7oG97XSb2R5AD5hmAjaA/natal-1-.png
+2026-12-12|policial|https://s2-g1.glbimg.com/at9OZxP_GKMRw9nqgGFk4TqpcUI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/0/FOfi83Q4qta8qtK206YQ/g1-pr-2026-11-18t171716.796.jpg
