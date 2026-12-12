@@ -139,6 +139,9 @@ ARQUIVO_POSTS_PUBLICADOS = "posts_publicados.txt"
 # UTILIDADES DE TEMPO
 # ==========================================================
 
+MARGEM_ANTES_MINUTOS = 15
+
+
 def obter_horario_utc():
     return datetime.now(timezone.utc)
 
@@ -148,12 +151,44 @@ def horario_para_minutos(hhmm):
     return h * 60 + m
 
 
-def dentro_da_janela(min_atual, min_agenda):
-    diferenca = min_atual - min_agenda
+def diferenca_minutos_agenda(agora_utc, horario_agenda):
+    """
+    Retorna a diferença em minutos entre o horário atual e `horario_agenda`
+    (negativo = antes do horário; positivo = depois do horário), tratando
+    corretamente a virada da meia-noite UTC para agendas como 23:30.
+    """
+    min_atual = agora_utc.hour * 60 + agora_utc.minute
+    min_agenda = horario_para_minutos(horario_agenda)
 
-    return 0 <= diferenca <= JANELA_MINUTOS
+    diff = min_atual - min_agenda
+    if diff < -720:
+        diff += 1440
+    elif diff > 720:
+        diff -= 1440
+
+    return diff
 
 
+def dentro_da_janela(agora_utc, horario_agenda):
+    diferenca = diferenca_minutos_agenda(agora_utc, horario_agenda)
+    return -MARGEM_ANTES_MINUTOS <= diferenca <= JANELA_MINUTOS
+
+
+def obter_data_agenda_utc(agora_utc, horario_agenda):
+    """
+    Mantém a data UTC do dia em que o slot da agenda pertence, mesmo
+    quando a execução ocorre após 00:00 UTC (ex.: slot 23:30 UTC rodando
+    às 00:20 UTC).
+    """
+    from datetime import timedelta
+
+    min_atual = agora_utc.hour * 60 + agora_utc.minute
+    min_agenda = horario_para_minutos(horario_agenda)
+
+    if (min_atual - min_agenda) < -720:
+        return (agora_utc - timedelta(days=1)).strftime("%Y-%m-%d")
+
+    return agora_utc.strftime("%Y-%m-%d")
 
 # ==========================================================
 # CONTROLE DE PUBLICAÇÃO
