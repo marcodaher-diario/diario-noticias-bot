@@ -1,9 +1,10 @@
-
 name: Bot Diario de Noticias
 
 on:
   schedule:
-    - cron: '7,22,37,52 * * * *'
+    # Dispara nos minutos :32 e :52 das horas da agenda e da hora seguinte (UTC)
+    # Cobre 09:30, 12:30, 15:30, 18:30, 21:30 e 23:30 UTC dentro da janela de 90 min
+    - cron: '32,52 9,10,12,13,15,16,18,19,21,22,23,0 * * *'
 
   workflow_dispatch:
     inputs:
@@ -45,12 +46,12 @@ jobs:
 
     steps:
       - name: Checkout Código
-        uses: actions/checkout@v6
+        uses: actions/checkout@v4
         with:
           persist-credentials: true
 
       - name: Configurar Python
-        uses: actions/setup-python@v6
+        uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
