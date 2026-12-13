@@ -354,3 +354,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-12|economia|https://s2-g1.glbimg.com/ONZD8hURz0blVIAN2nEZ8XQS2xg=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s03.video.glbimg.com/deo/vi/26/06/15330626
 2026-12-13|politica|https://s2-g1.glbimg.com/H5nUdlCoHADCtlaVNQG0yGw0xnY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/A/mxjeu8S1WQabsAW9e9BA/globo-canal-4-20261001-2000-frame-112737.jpeg
 2026-12-13|saude|https://images.pexels.com/photos/39032064/pexels-photo-39032064.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
+2026-12-13|tecnologia|https://s2-g1.glbimg.com/14irjLVUn-oSfoL29HRjRtQzSEA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/o/S7MFyQS6mmti2AKISKSw/curso-idosos.jpeg
