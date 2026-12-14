@@ -361,3 +361,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-14|politica|https://s2-g1.glbimg.com/T0WHSqk1NHEKdtcUwFIjSQjltFI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/u/v4va3PRZeM58Bsdwd24w/55686445356-1521575889-6k.jpg
 2026-12-14|saude|https://s2-g1.glbimg.com/C1Z7S8jq2Ky7CJFkvUDHkKZK47w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/x/JgkBxSQYWpmwXuAiRaew/agencia-inss-fortaleza.jpg
 2026-12-14|tecnologia|https://s2-g1.glbimg.com/G9Rar_LMavO-j7103aQM-Jn-7zE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/P/FDVNISTcaq9oex64Z4Pg/whatsapp-image-2026-12-14-at-08.30.19.jpeg
+2026-12-14|oportunidades|https://s2-g1.glbimg.com/6lpXSIepaZyRElzuyuDhIX4bP1A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/p/L/2fMRliRjKASfLJpGuGYw/salario-2.jpg
