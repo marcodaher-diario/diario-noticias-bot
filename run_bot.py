@@ -1199,44 +1199,35 @@ if __name__ == "__main__":
     print("Bot iniciado:", agora)
     print("Horário atual UTC:", agora)
 
-    data_atual = agora.strftime("%Y-%m-%d")
-    minutos_atuais = agora.hour * 60 + agora.minute
-
     horario_escolhido = None
     tema_escolhido = None
 
-    # Verifica somente os horários programados para hoje.
-    # Não recupera horários de dias anteriores.
     for horario_agenda, tema in AGENDA_POSTAGENS.items():
-
-        minutos_agenda = horario_para_minutos(horario_agenda)
-
-        if dentro_da_janela(minutos_atuais, minutos_agenda):
+        if dentro_da_janela(agora, horario_agenda):
             horario_escolhido = horario_agenda
             tema_escolhido = tema
             break
 
     if not horario_escolhido:
         print(
-            "Nenhum horário de publicação dentro da janela "
-            "de tolerância de 60 minutos. Aguardando a próxima agenda."
+            f"Nenhum horário de publicação dentro da janela "
+            f"de tolerância de {JANELA_MINUTOS} minutos. Aguardando a próxima agenda."
         )
         raise SystemExit(0)
 
-    print("Data da agenda:", data_atual)
+    data_agenda = obter_data_agenda_utc(agora, horario_escolhido)
+
+    print("Data da agenda:", data_agenda)
     print("Horário da agenda:", horario_escolhido)
     print("Editoria selecionada:", tema_escolhido)
 
-    # Impede que várias execuções do GitHub publiquem
-    # novamente o mesmo horário depois de uma publicação bem-sucedida.
-    if ja_postou(data_atual, horario_escolhido):
+    if ja_postou(data_agenda, horario_escolhido):
         print(
             "Este horário já teve uma publicação concluída. "
             "Nenhuma nova postagem será realizada."
         )
         raise SystemExit(0)
 
-    # Busca uma notícia atual para a editoria programada.
     noticia = buscar_noticia(tema_escolhido)
 
     if not noticia:
@@ -1247,7 +1238,6 @@ if __name__ == "__main__":
         )
         raise SystemExit(0)
 
-    # Publica exatamente a notícia selecionada.
     noticia_publicada = executar_modo_teste(
         tema_escolhido,
         True,
@@ -1261,9 +1251,8 @@ if __name__ == "__main__":
         )
         raise SystemExit(1)
 
-    # Registra o horário somente depois da publicação bem-sucedida.
     registrar_postagem(
-        data_atual,
+        data_agenda,
         horario_escolhido
     )
 
