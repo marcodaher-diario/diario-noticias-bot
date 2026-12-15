@@ -2,7 +2,6 @@ name: Bot Diario de Noticias
 
 on:
   schedule:
-    # Cobre de 15 min antes (:15 da hora anterior) até 90 min depois de cada slot UTC
     - cron: '15,35,55 8,11,14,17,20,22 * * *'
     - cron: '15,35,55 9,12,15,18,21,23 * * *'
     - cron: '15 10,13,16,19,22,0 * * *'
