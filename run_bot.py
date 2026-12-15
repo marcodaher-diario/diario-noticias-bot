@@ -116,132 +116,137 @@ def extrair_imagem_noticia(entry):
 
 
 # ==========================================================
-# CONFIGURAÇÃO
+# CONFIGURAÇÃO - FILA ROTATIVA SEM HORÁRIO FIXO
 # ==========================================================
 
-# Todos os horários abaixo estão em UTC.
-# Correspondem aos horários de Brasília acrescidos de 3 horas.
-AGENDA_POSTAGENS = {
-    "09:30": "policial",
-    "12:30": "economia",
-    "15:30": "politica",
-    "18:30": "saude",
-    "21:30": "tecnologia",
-    "23:30": "oportunidades"
-}
+FILA_EDITORIAS = [
+    "policial",
+    "economia",
+    "politica",
+    "saude",
+    "tecnologia",
+    "oportunidades"
+]
 
-JANELA_MINUTOS = 90
+INTERVALO_MINIMO_MINUTOS = 150  # 2h30 entre uma publicação e outra
+MAX_POSTS_POR_DIA = 6           # Limite máximo de postagens por dia (UTC)
 ARQUIVO_CONTROLE_DIARIO = "controle_diario.txt"
 ARQUIVO_POSTS_PUBLICADOS = "posts_publicados.txt"
 
 
 # ==========================================================
-# UTILIDADES DE TEMPO
+# UTILIDADES DE TEMPO E FILA
 # ==========================================================
-
-MARGEM_ANTES_MINUTOS = 15
-
 
 def obter_horario_utc():
     return datetime.now(timezone.utc)
 
 
-def horario_para_minutos(hhmm):
-    h, m = map(int, hhmm.split(":"))
-    return h * 60 + m
-
-
-def diferenca_minutos_agenda(agora_utc, horario_agenda):
+def ler_historico_publicacoes():
     """
-    Retorna a diferença em minutos entre o horário atual e `horario_agenda`
-    (negativo = antes do horário; positivo = depois do horário), tratando
-    corretamente a virada da meia-noite UTC para agendas como 23:30.
+    Lê registros no formato: YYYY-MM-DDTHH:MM:SS+00:00|editoria
+    Ignora linhas antigas no formato YYYY-MM-DD|HH:MM com segurança.
     """
-    min_atual = agora_utc.hour * 60 + agora_utc.minute
-    min_agenda = horario_para_minutos(horario_agenda)
-
-    diff = min_atual - min_agenda
-    if diff < -720:
-        diff += 1440
-    elif diff > 720:
-        diff -= 1440
-
-    return diff
-
-
-def dentro_da_janela(agora_utc, horario_agenda):
-    diferenca = diferenca_minutos_agenda(agora_utc, horario_agenda)
-    return -MARGEM_ANTES_MINUTOS <= diferenca <= JANELA_MINUTOS
-
-
-def obter_data_agenda_utc(agora_utc, horario_agenda):
-    """
-    Mantém a data UTC do dia em que o slot da agenda pertence, mesmo
-    quando a execução ocorre após 00:00 UTC (ex.: slot 23:30 UTC rodando
-    às 00:20 UTC).
-    """
-    from datetime import timedelta
-
-    min_atual = agora_utc.hour * 60 + agora_utc.minute
-    min_agenda = horario_para_minutos(horario_agenda)
-
-    if (min_atual - min_agenda) < -720:
-        return (agora_utc - timedelta(days=1)).strftime("%Y-%m-%d")
-
-    return agora_utc.strftime("%Y-%m-%d")
-
-# ==========================================================
-# CONTROLE DE PUBLICAÇÃO
-# ==========================================================
-
-def ja_postou(data_str, horario_agenda):
+    registros = []
 
     if not os.path.exists(ARQUIVO_CONTROLE_DIARIO):
-        return False
+        return registros
 
     with open(ARQUIVO_CONTROLE_DIARIO, "r", encoding="utf-8") as f:
-
         for linha in f:
-
             linha = linha.strip()
-
             if not linha or "|" not in linha:
                 continue
 
-            partes = linha.split("|")
+            partes = linha.split("|", 1)
+            if len(partes) != 2:
+                continue
 
-            if len(partes) == 2:
+            ts_str, valor = partes[0].strip(), partes[1].strip()
 
-                data, hora = partes
+            try:
+                dt = datetime.fromisoformat(ts_str)
+                if dt.tzinfo is None:
+                    dt = dt.replace(tzinfo=timezone.utc)
+                else:
+                    dt = dt.astimezone(timezone.utc)
+                registros.append((dt, valor))
+            except ValueError:
+                # Ignora registros antigos do formato de horário fixo
+                continue
 
-                if data == data_str and hora == horario_agenda:
-                    return True
-
-    return False
+    return registros
 
 
-def registrar_postagem(data_str, horario_agenda):
+def pode_publicar_agora(agora_utc):
+    """
+    Verifica se já passou o intervalo mínimo desde o último post
+    e se ainda não atingiu o limite diário.
+    """
+    registros = ler_historico_publicacoes()
 
+    if not registros:
+        return True, "Nenhuma publicação anterior registrada."
+
+    ultimo_dt, ultima_editoria = registros[-1]
+    minutos_passados = (agora_utc - ultimo_dt).total_seconds() / 60
+
+    if minutos_passados < INTERVALO_MINIMO_MINUTOS:
+        restante = int(INTERVALO_MINIMO_MINUTOS - minutos_passados)
+        return (
+            False,
+            f"Intervalo mínimo não atingido (último post '{ultima_editoria}' "
+            f"há {int(minutos_passados)} min; faltam ~{restante} min)."
+        )
+
+    if MAX_POSTS_POR_DIA:
+        hoje_str = agora_utc.strftime("%Y-%m-%d")
+        posts_hoje = sum(
+            1 for dt, _ in registros if dt.strftime("%Y-%m-%d") == hoje_str
+        )
+        if posts_hoje >= MAX_POSTS_POR_DIA:
+            return (
+                False,
+                f"Limite diário de {MAX_POSTS_POR_DIA} postagens já atingido hoje ({hoje_str})."
+            )
+
+    return True, "Liberado para publicação."
+
+
+def obter_ordem_fila_atual():
+    """
+    Retorna a lista de editorias começando pela próxima após a última publicada.
+    """
+    registros = ler_historico_publicacoes()
+
+    if not registros:
+        return list(FILA_EDITORIAS)
+
+    ultima_editoria = registros[-1][1]
+
+    if ultima_editoria not in FILA_EDITORIAS:
+        return list(FILA_EDITORIAS)
+
+    idx_proximo = (FILA_EDITORIAS.index(ultima_editoria) + 1) % len(FILA_EDITORIAS)
+    return FILA_EDITORIAS[idx_proximo:] + FILA_EDITORIAS[:idx_proximo]
+
+
+def registrar_postagem_fila(agora_utc, editoria):
     linhas = []
 
     if os.path.exists(ARQUIVO_CONTROLE_DIARIO):
-
         with open(ARQUIVO_CONTROLE_DIARIO, "r", encoding="utf-8") as f:
             linhas = f.readlines()
 
-    nova_linha = f"{data_str}|{horario_agenda}\n"
+    timestamp_iso = agora_utc.replace(microsecond=0).isoformat()
+    nova_linha = f"{timestamp_iso}|{editoria}\n"
 
-    if nova_linha not in linhas:
-        linhas.append(nova_linha)
-
-    # Mantém histórico suficiente para o teste de 30 dias.
-    # São seis publicações por dia: 180 registros em 30 dias.
+    linhas.append(nova_linha)
     linhas = linhas[-200:]
 
     with open(ARQUIVO_CONTROLE_DIARIO, "w", encoding="utf-8") as f:
         f.writelines(linhas)
-
-
+        
 # ==========================================================
 # CONTROLE DE LINKS
 # ==========================================================
@@ -1165,17 +1170,13 @@ if __name__ == "__main__":
         }
 
         opcao_tema = os.getenv("TEST_TEMA", "1").strip()
-
         tema_teste = editorias_teste.get(opcao_tema)
 
         if not tema_teste:
             print(f"Opção de editoria inválida: {opcao_tema}")
             raise SystemExit(1)
 
-        opcao_publicar = os.getenv(
-            "TEST_PUBLICAR",
-            "0"
-        ).strip()
+        opcao_publicar = os.getenv("TEST_PUBLICAR", "0").strip()
 
         if opcao_publicar not in ("0", "1"):
             print("Opção inválida para publicação. Use 0 ou 1.")
@@ -1196,47 +1197,36 @@ if __name__ == "__main__":
 
     agora = obter_horario_utc()
 
-    print("Bot iniciado:", agora)
-    print("Horário atual UTC:", agora)
+    print("Bot iniciado (modo fila rotativa):", agora)
 
-    horario_escolhido = None
+    liberado, motivo = pode_publicar_agora(agora)
+
+    if not liberado:
+        print(f"Aguardando próximo ciclo: {motivo}")
+        raise SystemExit(0)
+
+    ordem_fila = obter_ordem_fila_atual()
+    print("Ordem de tentativa na fila:", " -> ".join(ordem_fila))
+
     tema_escolhido = None
+    noticia = None
 
-    for horario_agenda, tema in AGENDA_POSTAGENS.items():
-        if dentro_da_janela(agora, horario_agenda):
-            horario_escolhido = horario_agenda
+    for tema in ordem_fila:
+        print(f"\n--- Verificando editoria: {tema} ---")
+        candidata = buscar_noticia(tema)
+        if candidata:
             tema_escolhido = tema
+            noticia = candidata
             break
 
-    if not horario_escolhido:
+    if not noticia or not tema_escolhido:
         print(
-            f"Nenhum horário de publicação dentro da janela "
-            f"de tolerância de {JANELA_MINUTOS} minutos. Aguardando a próxima agenda."
+            "Nenhuma notícia adequada encontrada em nenhuma editoria da fila. "
+            "Tentará novamente no próximo ciclo."
         )
         raise SystemExit(0)
 
-    data_agenda = obter_data_agenda_utc(agora, horario_escolhido)
-
-    print("Data da agenda:", data_agenda)
-    print("Horário da agenda:", horario_escolhido)
     print("Editoria selecionada:", tema_escolhido)
-
-    if ja_postou(data_agenda, horario_escolhido):
-        print(
-            "Este horário já teve uma publicação concluída. "
-            "Nenhuma nova postagem será realizada."
-        )
-        raise SystemExit(0)
-
-    noticia = buscar_noticia(tema_escolhido)
-
-    if not noticia:
-        print(
-            "Nenhuma notícia adequada encontrada. "
-            "O horário não será registrado como publicado. "
-            "Uma nova execução dentro da janela poderá tentar novamente."
-        )
-        raise SystemExit(0)
 
     noticia_publicada = executar_modo_teste(
         tema_escolhido,
@@ -1247,15 +1237,13 @@ if __name__ == "__main__":
     if not noticia_publicada:
         print(
             "A publicação não foi concluída. "
-            "O horário não será registrado como publicado."
+            "Nada será registrado no controle."
         )
         raise SystemExit(1)
 
-    registrar_postagem(
-        data_agenda,
-        horario_escolhido
-    )
+    registrar_postagem_fila(agora, tema_escolhido)
 
     print(
-        f"Post publicado com sucesso: {noticia_publicada['titulo']}"
+        f"Post publicado com sucesso [{tema_escolhido}]: "
+        f"{noticia_publicada['titulo']}"
     )
