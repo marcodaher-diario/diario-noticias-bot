@@ -364,3 +364,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-14|oportunidades|https://s2-g1.glbimg.com/6lpXSIepaZyRElzuyuDhIX4bP1A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/p/L/2fMRliRjKASfLJpGuGYw/salario-2.jpg
 2026-12-15|policial|https://images.pexels.com/photos/8644601/pexels-photo-8644601.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
 2026-12-15|economia|https://s2-g1.glbimg.com/geep14Ay9a1GgD7cOterOAd4c7M=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/2/8/VBrMpNQtGskoeIvKTfIg/no-money-g66fa6aae7-1280.jpg
+2026-12-15|politica|https://s2-g1.glbimg.com/BWvNuB3JptKvxzo9YZR_k52Yyog=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/B/k/uM9OIpTMytKo2GVeCM6w/coletiva-muralha-luana-06-oct-2025-frame-32149.jpeg
