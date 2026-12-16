@@ -1,5 +1,3 @@
-ibovespa-sobe-quase-2-com-ajuda-do-exterior
-https://g1.globo.com/economia/noticia/2026/08/21/entrevista-dario-durigan.ghtml
 durigan-diz-que-crise-da-casas-bahia-no
 https://g1.globo.com/ma/maranhao/noticia/2026/08/23/dois-suspeitos-sao-presos-durante-operacao-que-investiga-homicidio-no-interior-do-maranhao.ghtml
 dois-suspeitos-so-presos-durante-operao-que-investiga
@@ -298,3 +296,5 @@ https://g1.globo.com/jornal-nacional/noticia/2026/12/14/gigantes-da-tecnologia-p
 gigantes-da-tecnologia-pedem-ao-governo-americano-regras
 https://g1.globo.com/loterias/lotofacil/noticia/2026/12/14/lotofacil-hoje-resultado-do-concurso-3854-e-numeros-sorteados.ghtml
 lotofacil-hoje-resultado-do-concurso-3854-e-numeros
+https://g1.globo.com/sp/santos-regiao/noticia/2026/12/16/chuva-obras-e-escolta-policial-o-que-provocou-confronto-entre-torcidas-de-santos-e-botafogo-em-sp.ghtml
+chuva-obras-e-escolta-policial-o-que-provocou

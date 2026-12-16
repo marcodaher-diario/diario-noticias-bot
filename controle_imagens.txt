@@ -368,3 +368,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-15|saude|https://s2-g1.glbimg.com/n-UK8x0nkIOpGfFzYAovesIdL88=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/U/KBB1atT2Ag30WlVVbwdw/design-sem-nome-22-.png
 2026-12-15|tecnologia|https://s2-g1.glbimg.com/RzPfnTqQp51wLH3d7-2h2JQ2O4w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/a/XK4rqVRjipLhmorQEdwQ/globo-canal-4-20261214-2000-frame-91690.jpeg
 2026-12-15|oportunidades|https://s2-g1.glbimg.com/9nqK1wVfGUt-ev7jNEDkoeiru50=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/e/JdHjoIRV6wgHFof1TmBQ/lotofacil-3854-bsvtd.jpeg
+2026-12-16|policial|https://s2-g1.glbimg.com/G28rpvR1xwZBuqsHXYRHeMe3mCA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/r/SdUsEBS9yEONJEp3ph5Q/comemora-confronto.jpg
