@@ -1,5 +1,3 @@
-datafolha-para-50-dos-eleitores-h-chance-de
-https://g1.globo.com/ba/bahia/noticia/2026/08/24/video-mostra-momento-em-que-homem-e-morto-durante-ataque-de-torcida-organizada-em-salvador.ghtml
 vdeo-mostra-momento-em-que-homem-morto-durante
 https://g1.globo.com/economia/noticia/2026/08/24/mercado-financeiro-baixa-projecao-de-crescimento-da-economia-em-2026-para-195percent.ghtml
 mercado-financeiro-baixa-projeo-de-crescimento-da-economia
@@ -298,3 +296,5 @@ https://g1.globo.com/mg/minas-gerais/noticia/2026/12/16/camara-de-bh-recebe-pedi
 camara-de-bh-protocola-pedidos-de-abertura-de
 https://g1.globo.com/saude/noticia/2026/12/17/dengue-ameaca-america-latina-e-el-nino-pode-piorar-cenario-dizem-pesquisadores.ghtml
 dengue-ameaca-america-latina-e-el-nino-pode
+https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/17/google-ia-ciber.ghtml
+google-lanca-gemini-titanium-ia-de-ciberseguranca-que
