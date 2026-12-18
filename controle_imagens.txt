@@ -374,3 +374,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-17|saude|https://s2-g1.glbimg.com/VtFbk-acIlui16DPLGpVpZfUkxU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/z/dUN7B2Rh2vBu0FD0bAlw/rodovia-inundada-em-canoas-rs-em-maio-de-2024-durante-as-enchentes-que-especialistas-associam-as-mudancas-climaticas-e-ao-el-nino.jpeg
 2026-12-17|tecnologia|https://s2-g1.glbimg.com/7PFDMRJSG5oIIGSR8hCR36RnQA0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/1/uYO27BSu6BdX0wiclKmQ/videoframe-2376.png
 2026-12-17|oportunidades|https://s2-g1.glbimg.com/m452ZePpebbEvHkM9fwZrsT_MbA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/d/Q/5Yd4GBRnSTsJoJ8r4XaQ/420486.png
+2026-12-18|policial|https://s2-g1.glbimg.com/rYh5Dbi6QiI07DutBenUB6rpqqM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/T/hBNstkSJKyyiB26FnY0g/whatsapp-image-2026-08-24-at-16.36.06-2-.jpeg
