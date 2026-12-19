@@ -382,3 +382,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-19|oportunidades|https://s2-g1.glbimg.com/LEcy6uaBF_pOUQXiqgqLc0L74vY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/i/B/rrgqxOQPWthwWBGtxI4g/air-conditioner-7267527-1280.jpg
 2026-12-19|policial|https://s2-g1.glbimg.com/Knispa7KurS9-uIuJLtU_LAxkEk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/G/Kd2mluQta0hk4yt8Fn3Q/thumb-fotos-1-.jpg
 2026-12-19|economia|https://s2-g1.glbimg.com/OcC_2t6xQaxEQ2A4C8d4_cBgCJ8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/f/IMe1hNQBKdU6eERMjb9A/shakira-praia-central-balneario-camboriu.jpg
+2026-12-19|politica|https://s2-g1.glbimg.com/YVCO9TsLEQCRGvBZl4-bi1PoqnE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/I/c/5VYk3xSCWsQgz3BWr4YA/ribeirao-branco.jpg
