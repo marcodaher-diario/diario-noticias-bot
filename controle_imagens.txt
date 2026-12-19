@@ -378,3 +378,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-18|economia|https://s2-g1.glbimg.com/cQv5KrBHTRn5zU6Ka9B3uManZDY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/O/RaNu2aR2AmVZg7GZatIA/image00001.jpeg
 2026-12-18|politica|https://s2-g1.glbimg.com/y1D6O-SnDgFEzVIz9o71tKOGRhM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/o/lYfJSlQ5GgvJolfsLGDw/55604225138-5263c876bf-k.jpg
 2026-12-18|saude|https://s2-g1.glbimg.com/Q4dhRmiycyAYrtTWmDzoNTC7hIE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/S/EWM2tQSuqNVvlNgAU46g/dezembro-laranja-1.jpg
+2026-12-19|tecnologia|https://s2-g1.glbimg.com/HClNn5S2NG_XwaJCfxi7qxF92Dw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/A/BFyc7RSQGK4HqCvtvrCA/megaspeed.jpg
