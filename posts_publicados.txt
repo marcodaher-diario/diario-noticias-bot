@@ -1,5 +1,3 @@
-dlar-cai-com-foco-em-dados-dos-eua
-https://g1.globo.com/economia/noticia/2026/09/04/dolar-ibovespa.ghtml
 dlar-avana-aps-pesquisa-eleitoral-e-dados-de
 https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/helioschwartsman/2026/09/economia-moral.shtml
 economia-moral
@@ -298,3 +296,5 @@ https://g1.globo.com/ce/ceara/noticia/2026/12/20/data-center-no-ceara-restricoes
 data-center-no-ceara-restricoes-de-chips-de
 https://g1.globo.com/pe/pernambuco/noticia/2026/12/20/concursos-e-selecoes-em-pe-tem-mais-de-13-mil-vagas-e-salarios-de-ate-r-85-mil-saiba-como-se-inscrever.ghtml
 concursos-e-selecoes-em-pe-tem-mais-de
+https://g1.globo.com/ac/acre/noticia/2026/12/20/jovem-de-25-anos-e-morto-a-facadas-apos-discussao-em-festa-no-ac-suspeito-e-preso-e-confessa-crime.ghtml
+jovem-de-25-anos-e-morto-a-facadas
