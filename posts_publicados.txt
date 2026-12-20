@@ -1,5 +1,3 @@
-dlar-recua-com-foco-na-poltica-e-em
-https://g1.globo.com/economia/noticia/2026/09/03/dolar-ibovespa.ghtml
 dlar-cai-com-foco-em-dados-dos-eua
 https://g1.globo.com/economia/noticia/2026/09/04/dolar-ibovespa.ghtml
 dlar-avana-aps-pesquisa-eleitoral-e-dados-de
@@ -298,3 +296,5 @@ https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-deve-registrar-men
 brasil-deve-registrar-menor-numero-de-casos-de
 https://g1.globo.com/ce/ceara/noticia/2026/12/20/data-center-no-ceara-restricoes-de-chips-de-ia-dos-eua-podem-impactar-obra.ghtml
 data-center-no-ceara-restricoes-de-chips-de
+https://g1.globo.com/pe/pernambuco/noticia/2026/12/20/concursos-e-selecoes-em-pe-tem-mais-de-13-mil-vagas-e-salarios-de-ate-r-85-mil-saiba-como-se-inscrever.ghtml
+concursos-e-selecoes-em-pe-tem-mais-de
