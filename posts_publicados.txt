@@ -1,5 +1,3 @@
-justia-protege-casas-bahia-de-cobranas-por-180
-https://g1.globo.com/economia/noticia/2026/09/01/pib-mostra-desaceleracao-importante-da-economia-e-acende-alerta-sobre-consumo-das-familias-apontam-economistas.ghtml
 pib-tem-desacelerao-importante-e-consumo-das-famlias
 https://g1.globo.com/economia/noticia/2026/09/02/dolar-ibovespa.ghtml
 dlar-recua-com-foco-na-poltica-e-em
@@ -298,3 +296,5 @@ https://g1.globo.com/sc/santa-catarina/noticia/2026/12/19/shakira-balneario-camb
 comprou-ingresso-para-ver-shakira-em-balneario-camboriu
 https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/19/apos-cassacao-de-chapa-presidente-da-camara-assume-prefeitura-de-ribeirao-branco-e-suspende-movimentacoes-financeiras.ghtml
 apos-cassacao-de-chapa-presidente-da-camara-assume
+https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-deve-registrar-menor-numero-de-casos-de-malaria-em-48-anos
+brasil-deve-registrar-menor-numero-de-casos-de
