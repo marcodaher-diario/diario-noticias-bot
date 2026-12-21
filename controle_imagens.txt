@@ -391,3 +391,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-21|policial|https://f.i.uol.com.br/fotografia/2026/12/20/17978031326b284c7c31c64_1797803132_3x2_xl.jpg
 2026-12-21|economia|https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2023/03/Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg?w=1200&h=630&crop=1
 2026-12-21|politica|https://f.i.uol.com.br/fotografia/2026/07/10/17837237626a5176f24e3a5_1783723762_3x2_rt.jpg
+2026-12-21|saude|https://f.i.uol.com.br/fotografia/2023/02/10/167607079663e6cf8cdd283_1676070796_3x2_rt.jpg
