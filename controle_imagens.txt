@@ -389,3 +389,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-20|policial|https://images.pexels.com/photos/30773222/pexels-photo-30773222.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
 2026-12-21|economia|https://s2-g1.glbimg.com/BdoNRlITbQHEPh8toki0ovEzTNc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/J/AzvzwMTM2tw7wH8ehNHg/not-fachada.jpg
 2026-12-21|policial|https://f.i.uol.com.br/fotografia/2026/12/20/17978031326b284c7c31c64_1797803132_3x2_xl.jpg
+2026-12-21|economia|https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2023/03/Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg?w=1200&h=630&crop=1
