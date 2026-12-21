@@ -387,3 +387,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-20|tecnologia|https://s2-g1.glbimg.com/AQifzzEGFoxxWV-KU8YRhzLTUw0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/m/29LC3oRN2iDSH5PJFibQ/datacenters-funcionam-24-horas-por-dia-e-concentram-uma-grande-quantidade-de-equipamentos.jpg
 2026-12-20|oportunidades|https://s2-g1.glbimg.com/3O0ZfyMjiYhcFcqrpA5RIR4-nVI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/r/Y/gRapgHSLiIHwYvA27Hkw/concurso.jpeg
 2026-12-20|policial|https://images.pexels.com/photos/30773222/pexels-photo-30773222.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
+2026-12-21|economia|https://s2-g1.glbimg.com/BdoNRlITbQHEPh8toki0ovEzTNc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/J/AzvzwMTM2tw7wH8ehNHg/not-fachada.jpg
