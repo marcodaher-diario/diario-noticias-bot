@@ -393,3 +393,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-21|politica|https://f.i.uol.com.br/fotografia/2026/07/10/17837237626a5176f24e3a5_1783723762_3x2_rt.jpg
 2026-12-21|saude|https://f.i.uol.com.br/fotografia/2023/02/10/167607079663e6cf8cdd283_1676070796_3x2_rt.jpg
 2026-12-21|tecnologia|https://s2-g1.glbimg.com/pe94Q359wqIdm-3zMGTAKNXFJRg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/B/meNGe2R6uqsHHMDF5fHw/afp-20260513-b2l38zv-v1-highres-filesfrancetechnologyaihealthpsychosis.jpg
+2026-12-21|oportunidades|https://images.pexels.com/photos/8644601/pexels-photo-8644601.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
