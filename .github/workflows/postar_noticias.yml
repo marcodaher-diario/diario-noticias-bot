@@ -2,8 +2,8 @@ name: Bot Diario de Noticias
 
 on:
   schedule:
-    # Acorda o robô a cada 2 horas; o run_bot.py controla o intervalo mínimo de 2h30 e a fila
-    - cron: '15 */2 * * *'
+    # Acorda o robô a cada 2 horas; o run_bot.py controla o intervalo mínimo de 2h00 e a fila
+    - cron: '15 */2 * * *'   
 
   workflow_dispatch:
     inputs:
