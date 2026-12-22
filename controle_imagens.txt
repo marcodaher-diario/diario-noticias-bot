@@ -400,3 +400,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-22|economia|https://s2-g1.glbimg.com/VFUMUFyVg3zgA2hhtPDkiKKopTw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/d/0dQ4VPSPOSm72zuAdMsw/17976350226b25bbce63b1b-1797635022-3x2-xl.jpg
 2026-12-22|politica|https://s2-g1.glbimg.com/AYCsiyGVNqg0uyo5F0gH7WOiZaM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/A/FCBESkTkyr8uwsBAaAsg/globo-canal-4-20261221-2000-frame-57543.jpeg
 2026-12-22|tecnologia|https://s2-g1.glbimg.com/r4AZ0o54LrFCsiQlGgRJwRfc7d4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/x/M1kOzNT8KwaWQ39TVjhQ/celular-seguro.jpg
+2026-12-22|oportunidades|https://s2-g1.glbimg.com/V7PcX31Ry4CbJhWI_c9FjHI0kTo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/j/c/xyPHmjSxWb13ZKg52JFA/if-baiano-serrinha.jpg
