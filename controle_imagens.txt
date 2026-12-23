@@ -402,3 +402,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-22|tecnologia|https://s2-g1.glbimg.com/r4AZ0o54LrFCsiQlGgRJwRfc7d4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/x/M1kOzNT8KwaWQ39TVjhQ/celular-seguro.jpg
 2026-12-22|oportunidades|https://s2-g1.glbimg.com/V7PcX31Ry4CbJhWI_c9FjHI0kTo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/j/c/xyPHmjSxWb13ZKg52JFA/if-baiano-serrinha.jpg
 2026-12-22|policial|https://s2-g1.glbimg.com/j0Bqq13Wz_0liwxErtVTdai5igw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/A/BECFhqQWmRMs398gHK9g/pmmg-viatura-1-.jpg
+2026-12-23|economia|https://f.i.uol.com.br/fotografia/2026/10/21/17926215656ad93bfde138c_1792621565_3x2_rt.jpg
