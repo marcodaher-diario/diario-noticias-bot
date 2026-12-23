@@ -404,3 +404,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-22|policial|https://s2-g1.glbimg.com/j0Bqq13Wz_0liwxErtVTdai5igw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/A/BECFhqQWmRMs398gHK9g/pmmg-viatura-1-.jpg
 2026-12-23|economia|https://f.i.uol.com.br/fotografia/2026/10/21/17926215656ad93bfde138c_1792621565_3x2_rt.jpg
 2026-12-23|politica|https://s2-g1.glbimg.com/4srXwu_RU1TawSnfj1ImCIVTxjg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/q/7nq4zxRaaSVxkB4MFbMg/design-sem-nome.png
+2026-12-23|saude|https://s2-g1.glbimg.com/xERjkLNOBTeHdQcMjAjKcMOrQVA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/G/nWyA0tRWqh987q5vBuMQ/capa-.jpg
