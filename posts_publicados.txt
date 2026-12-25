@@ -1,5 +1,3 @@
-https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/10/companhias-aereas-preveem-anos-dificeis-com-alta-de-custos-e-temor-de-inflacao.shtml
-companhias-areas-preveem-anos-difceis-com-alta-de
 https://g1.globo.com/mg/minas-gerais/noticia/2026/10/17/manifestantes-fazem-ato-pro-lula-em-bh.ghtml
 manifestantes-fazem-ato-prlula-em-bh
 https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/nao-vejo-problema-mas-nao-resolve-a-questao-diz-gilmar-sobre-abertura-de-sigilo-do-stf-no-caso-master.shtml
@@ -298,3 +296,5 @@ https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/25/previsao-do-t
 previsao-do-tempo-hoje-para-novo-planalto-go
 https://g1.globo.com/go/goias/noticia/2026/12/25/indenizacao-de-r-383-mil-servidora-que-nao-concluiu-doutorado-no-prazo-por-problemas-de-saude-defendeu-tese-8-anos-apos-data-limite.ghtml
 indenizacao-de-r-383-mil-servidora-que-nao
+https://g1.globo.com/mundo/noticia/2026/12/25/charles-ia.ghtml
+rei-charles-iii-faz-apelo-para-que-ia
