@@ -410,3 +410,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-24|policial|https://s2-g1.glbimg.com/sGxxtuL6-30p16xsOKXaiCN6Rcs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/e/RHP8KnQZaxsVXusrCpiA/nao-apagar-montagem-estadual-21-.png
 2026-12-24|economia|https://f.i.uol.com.br/fotografia/2026/12/16/17974596706b230ed6aa01d_1797459670_3x2_rt.jpg
 2026-12-25|politica|https://s2-g1.glbimg.com/P5y3tXEjOTIscT4ubtgxrQJ_giE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/f/z9TRkWTEGJCs7U08ntMg/previsao-tempo-novo-planalto-2026-12-25-image-today.jpeg
+2026-12-25|saude|https://s2-g1.glbimg.com/KZUF12CuL840L96LqYLS-gIeqWA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/u/Ee6NCsS4Sx0XiEB9ucuw/copia-de-copia-de-copia-de-padrao-foto-g1-goias-12-.jpg
