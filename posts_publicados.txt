@@ -1,5 +1,3 @@
-https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/democratas-garantem-258-cadeiras-na-camara-melhor-resultado-desde-1992.shtml
-democratas-garantem-258-cadeiras-na-cmara-melhor-resultado
 https://g1.globo.com/economia/blog/ana-flor/post/2026/11/24/governo-prepara-pec-com-medidas-de-para-dar-potencia-fiscal-e-assegurar-cumprimento-de-meta.ghtml
 governo-prepara-pec-com-medidas-para-dar-potncia
 https://g1.globo.com/go/goias/noticia/2026/11/26/policiais-militares-sao-suspeitos-de-matar-jovem-e-fingir-confronto-em-goias.ghtml
@@ -298,3 +296,5 @@ https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.
 suspeito-de-feminicidio-em-estacionamento-de-academia-morre
 https://g1.globo.com/ba/bahia/noticia/2026/12/26/especialistas-apontam-o-consumo-do-peixe-leao-como-solucao-contra-riscos-ambientais-provocados-pela-especie-na-bahia.ghtml
 especialistas-apontam-o-consumo-do-peixeleao-como-solucao
+https://g1.globo.com/politica/noticia/2026/12/26/lula-anuncia-fatima-bezerra-como-ministra-das-mulheres.ghtml
+lula-anuncia-a-governadora-do-rn-fatima-bezerra

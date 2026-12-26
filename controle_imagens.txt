@@ -415,3 +415,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-26|oportunidades|https://s2-g1.glbimg.com/77HUzV3syYrtoWtpXSKZwjt5s3Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/O/a15pmzSLacys7sPWJ1eQ/padrao-imagem-g1-93-.png
 2026-12-26|policial|https://f.i.uol.com.br/fotografia/2026/09/13/17893145296aa6c5e1aa12e_1789314529_3x2_xl.jpg
 2026-12-26|economia|https://s2-g1.glbimg.com/6Em_f1c01cEVbbUMf-7DZz4v7rM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/I/pknVa2QgqplZ8c1UStzA/thumb-fotos.jpg
+2026-12-26|politica|https://s2-g1.glbimg.com/EGAKOha0cWUx3rBsJlvZsbjMjqE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/g/Ql2AT6SDCrIr0IouFFsQ/55370419846-ec4f0da9a1-k.jpg
