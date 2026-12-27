@@ -128,7 +128,7 @@ FILA_EDITORIAS = [
     "oportunidades"
 ]
 
-INTERVALO_MINIMO_MINUTOS = 100  # 2h00 entre uma publicação e outra
+INTERVALO_MINIMO_MINUTOS = 90  # 1h30 entre uma publicação e outra
 MAX_POSTS_POR_DIA = 12          # Limite máximo de postagens por dia (UTC)
 ARQUIVO_CONTROLE_DIARIO = "controle_diario.txt"
 ARQUIVO_POSTS_PUBLICADOS = "posts_publicados.txt"
