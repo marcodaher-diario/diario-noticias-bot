@@ -983,6 +983,7 @@ def gerar_tags_seo(titulo, texto):
     return resultado
 
 
+
 # ==========================================================
 # MODO TESTE E PUBLICAÇÃO
 # ==========================================================
@@ -1019,9 +1020,6 @@ def executar_modo_teste(
     )
 
     # Impede que uma falha do Gemini avance para imagens, HTML ou SEO.
-    # Sem uma matéria válida, a notícia não pode ser publicada nem
-    # registrada como concluída. Uma nova execução dentro da janela
-    # de tolerância poderá tentar novamente.
     if not isinstance(texto_ia, str) or not texto_ia.strip():
         print(
             "ERRO: o Gemini não retornou uma matéria válida. "
@@ -1115,9 +1113,21 @@ def executar_modo_teste(
     print("Tags:", tags)
     print("Tamanho do HTML:", len(html))
 
+    # ======================================================
+    # TESTE SEM PUBLICAÇÃO
+    # Não registra notícia nem imagem.
+    # ======================================================
+
     if not publicar:
-        print("Modo teste sem publicação.")
+        print(
+            "Modo teste sem publicação. "
+            "Nenhum arquivo de controle será alterado."
+        )
         return noticia
+
+    # ======================================================
+    # PUBLICAÇÃO NO BLOGGER
+    # ======================================================
 
     creds = Credentials.from_authorized_user_file(
         "token.json"
@@ -1129,7 +1139,7 @@ def executar_modo_teste(
         credentials=creds
     )
 
-    service.posts().insert(
+    resultado_publicacao = service.posts().insert(
         blogId=BLOG_ID,
         body={
             "title": titulo_final,
@@ -1139,18 +1149,75 @@ def executar_modo_teste(
         isDraft=False
     ).execute()
 
-    print("Postagem publicada com sucesso.")
+    # ======================================================
+    # CONFIRMAÇÃO DA PUBLICAÇÃO
+    # ======================================================
 
-    # Registra a notícia para evitar republicação futura.
-    registrar_link_publicado(noticia["link"])
-    registrar_link_publicado(
-        gerar_id_noticia(noticia["titulo"])
+    if not resultado_publicacao or not resultado_publicacao.get("id"):
+        print(
+            "ERRO: o Blogger não confirmou a publicação. "
+            "Os controles de notícia e imagem não serão atualizados."
+        )
+        return None
+
+    print(
+        "Postagem publicada com sucesso. "
+        "ID:", resultado_publicacao["id"]
     )
-    
-    print("Notícia registrada no controle de duplicidade.")
-    
-    return noticia
 
+    # ======================================================
+    # REGISTRO DA NOTÍCIA PUBLICADA
+    # ======================================================
+
+    try:
+
+        registrar_link_publicado(noticia["link"])
+
+        registrar_link_publicado(
+            gerar_id_noticia(noticia["titulo"])
+        )
+
+        print("Notícia registrada no controle de duplicidade.")
+
+    except Exception as erro:
+
+        print(
+            "AVISO: a postagem foi publicada, mas ocorreu um erro "
+            f"ao registrar a notícia: {erro}"
+        )
+
+    # ======================================================
+    # REGISTRO DA IMAGEM UTILIZADA
+    # ======================================================
+
+    try:
+
+        if imagem_final:
+            imagem_registrada = imagem_engine.registrar_imagem(
+                tema_forcado,
+                imagem_final
+            )
+
+            if imagem_registrada:
+                print("Imagem registrada no controle de utilização.")
+            else:
+                print(
+                    "AVISO: a imagem não foi registrada no controle."
+                )
+        else:
+            print(
+                "AVISO: a postagem foi publicada sem imagem. "
+                "Nenhum registro de imagem foi realizado."
+            )
+
+    except Exception as erro:
+
+        print(
+            "AVISO: a postagem foi publicada, mas ocorreu um erro "
+            f"ao registrar a imagem: {erro}"
+        )
+
+    return noticia
 
 # ==========================================================
 # EXECUÇÃO PRINCIPAL
