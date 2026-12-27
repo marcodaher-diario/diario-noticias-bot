@@ -11,6 +11,7 @@ from io import BytesIO
 ARQUIVO_CONTROLE_IMAGENS = "controle_imagens.txt"
 PASTA_ASSETS = "assets"
 DIAS_BLOQUEIO = 30
+LIMITE_REGISTROS_CONTROLE = 400
 
 
 class ImageEngine:
@@ -65,9 +66,21 @@ class ImageEngine:
 
     def _registrar_imagem(self, tema, url):
         hoje = datetime.utcnow().strftime("%Y-%m-%d")
+        nova_linha = f"{hoje}|{tema}|{url}\n"
 
-        with open(ARQUIVO_CONTROLE_IMAGENS, "a", encoding="utf-8") as f:
-            f.write(f"{hoje}|{tema}|{url}\n")
+        linhas = []
+
+        if os.path.exists(ARQUIVO_CONTROLE_IMAGENS):
+            with open(ARQUIVO_CONTROLE_IMAGENS, "r", encoding="utf-8") as f:
+                linhas = f.readlines()
+
+        linhas.append(nova_linha)
+
+        # Mantém somente os 400 registros mais recentes
+        linhas = linhas[-LIMITE_REGISTROS_CONTROLE:]
+
+        with open(ARQUIVO_CONTROLE_IMAGENS, "w", encoding="utf-8") as f:
+            f.writelines(linhas)
 
 
     # ==========================================================
