@@ -419,3 +419,4 @@ eu-paragrafo-2026-05-24t093440.265.png
 2026-12-26|saude|https://s2-g1.glbimg.com/y1AP95_krgK2mUlZve4ZMFTEo5Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/B/XP8pr5RmqbdOct8uhqZA/edicao-imagens-g1-2026-12-17t102346.981.jpg
 2026-12-27|tecnologia|https://f.i.uol.com.br/fotografia/2025/02/03/173862748467a1599c659c1_1738627484_3x2_rt.jpg
 2026-12-27|oportunidades|https://s2-g1.glbimg.com/yVnlWQSBIZ01NKqEK6fHA93R1ls=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/7/BrE80eQh2sFgpSqYWTQg/dhpp-2.jpg
+2026-12-27|policial|https://s2-g1.glbimg.com/u89VwnRoWncNaWUZIUOiBfBQCyU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/Q/1Me7i6S3WLWpgVJMRfXA/quente-1-.png
