@@ -1,3 +1,4 @@
+
 # -*- coding: utf-8 -*-
 
 import os
@@ -70,6 +71,24 @@ class ImageEngine:
 
 
     # ==========================================================
+    # REGISTRO PÚBLICO DE IMAGEM UTILIZADA
+    # ==========================================================
+
+    def registrar_imagem(self, tema, url):
+        """
+        Registra a imagem como utilizada.
+        Deve ser chamado somente depois que a publicação
+        no Blogger for confirmada com sucesso.
+        """
+
+        if not tema or not url:
+            return False
+
+        self._registrar_imagem(tema, url)
+        return True
+
+
+    # ==========================================================
     # VERIFICAR TAMANHO RSS (>= 600px)
     # ==========================================================
 
@@ -111,8 +130,8 @@ class ImageEngine:
                 img_url = foto["src"]["large"]
 
                 if not self._imagem_usada_recentemente(tema, img_url):
-                    self._registrar_imagem(tema, img_url)
                     return img_url
+
         except:
             pass
 
@@ -145,8 +164,8 @@ class ImageEngine:
                 img_url = foto["urls"]["regular"]
 
                 if not self._imagem_usada_recentemente(tema, img_url):
-                    self._registrar_imagem(tema, img_url)
                     return img_url
+
         except:
             pass
 
@@ -164,7 +183,10 @@ class ImageEngine:
         if not os.path.exists(pasta_tema):
             return None
 
-        arquivos = sorted([f for f in os.listdir(pasta_tema) if f.lower().endswith(".jpg")])
+        arquivos = sorted([
+            f for f in os.listdir(pasta_tema)
+            if f.lower().endswith(".jpg")
+        ])
 
         if not arquivos:
             return None
@@ -202,52 +224,52 @@ class ImageEngine:
 
         caminho_relativo = f"{PASTA_ASSETS}/{tema}/{proximo}"
 
-        url_publica = f"https://marcodaher-diario.github.io/diario-noticias-bot/{caminho_relativo}"
-
-        self._registrar_imagem(tema, url_publica)
+        url_publica = (
+            f"https://marcodaher-diario.github.io/"
+            f"diario-noticias-bot/{caminho_relativo}"
+        )
 
         return url_publica
 
 
     # ==========================================================
-    # FUNÇÃO PRINCIPAL (ATUALIZADA)
+    # FUNÇÃO PRINCIPAL
     # ==========================================================
 
     def obter_imagem(self, noticia, tema, query_ia=None):
 
-        # 1️⃣ Tenta Imagem do RSS primeiro (Sempre preferível por ser a real da notícia)
+        # 1. Tenta imagem do RSS primeiro
         rss_img = noticia.get("imagem", "")
 
         if rss_img and self._rss_valida(rss_img):
             if not self._imagem_usada_recentemente(tema, rss_img):
-                self._registrar_imagem(tema, rss_img)
                 return rss_img
 
-        # 2️⃣ Define a Query de Busca
-        # Se a IA enviou uma query traduzida (ex: "Dubai skyline night"), usamos ela.
-        # Caso contrário, usamos a lógica antiga traduzida para inglês para evitar erros.
+        # 2. Define a query de busca
         if query_ia:
             query = query_ia
         else:
-            # Fallback seguro em inglês caso a IA falhe
             fallbacks = {
                 "policial": "police patrol car lights",
                 "politica": "brazil congress building",
                 "economia": "financial stock market charts"
             }
+
             query = fallbacks.get(tema, "news reporter")
 
-        # 3️⃣ Busca Pexels
+        # 3. Busca Pexels
         if self.pexels_key:
             img = self._buscar_pexels(query, tema)
+
             if img:
                 return img
 
-        # 4️⃣ Busca Unsplash
+        # 4. Busca Unsplash
         if self.unsplash_key:
             img = self._buscar_unsplash(query, tema)
+
             if img:
                 return img
 
-        # 5️⃣ Fallback final: Imagem Institucional local
+        # 5. Fallback: imagem institucional local
         return self._buscar_institucional(tema)
