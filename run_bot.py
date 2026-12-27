@@ -242,7 +242,7 @@ def registrar_postagem_fila(agora_utc, editoria):
     nova_linha = f"{timestamp_iso}|{editoria}\n"
 
     linhas.append(nova_linha)
-    linhas = linhas[-200:]
+    linhas = linhas[-400:]
 
     with open(ARQUIVO_CONTROLE_DIARIO, "w", encoding="utf-8") as f:
         f.writelines(linhas)
@@ -265,7 +265,7 @@ def registrar_link_publicado(link):
     if nova_linha not in linhas:
         linhas.append(nova_linha)
 
-    linhas = linhas[-300:]
+    linhas = linhas[-400:]
 
     with open(ARQUIVO_POSTS_PUBLICADOS, "w", encoding="utf-8") as f:
         f.writelines(linhas)
