@@ -1,4 +1,3 @@
-2026-06-05|economia|https://s2-g1.glbimg.com/5b3No2jzOqlFV_iL1WjQlBxTNwQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/f/D/MS4yEaTkqIFoMjdGfx3A/2025-12-31t181616z-716243511-rc2tria44ux8-rtrmadp-3-usa-moneymarket-liquidity.jpg
 2026-06-05|politica|https://f.i.uol.com.br/fotografia/2026/05/15/17788742576a0777915a935_1778874257_3x2_rt.jpg
 2026-06-06|policial|https://s2-g1.glbimg.com/NLUBjFYoWxGRjp3WlyVWvQRGw5k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/J/TiSJkyTEeNtsgvQGEEHg/foto-no-tamanho-home-33-.png
 2026-06-06|economia|https://s2-g1.glbimg.com/PQIIfv9mx0sDx0H5NIhw9MucWIs=/s.glbimg.com/jo/g1/f/original/2015/08/12/china_moeda_ap_1.jpg
@@ -398,3 +397,4 @@
 2026-12-28|politica|https://s2-g1.glbimg.com/U_oIS5xzNUk-HxbwQIA2-QFYvlM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/z/A0HFHKTGO1sW44W0pnBQ/foto-0010.jpg.jpeg
 2026-12-28|policial|https://s2-g1.glbimg.com/dMKMPcho4S4y78jYuzUtil8a0Wk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/A/sbWhyJTuSjhMZu4ZaBzQ/suspeitos-ok-mais-um.png
 2026-12-28|tecnologia|https://s2-g1.glbimg.com/TrV19ZqdQG2oBqar2nA0SsxGNT0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/G/9fPLyrQXmgjnK57rPvEQ/pts-aerea-3.jpg
+2026-12-28|politica|https://s2-g1.glbimg.com/Naj5hvT0Wctiesn9h6YH-2eJWM8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/5/fMdEmDSPGDwetbmsBQqQ/2026-03-13t090033z-1380595140-rc2d2jafqprm-rtrmadp-3-usa-cuba.jpg
