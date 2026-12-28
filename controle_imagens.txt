@@ -397,3 +397,4 @@
 2026-12-28|politica|https://s2-g1.glbimg.com/4A7QV_gPSh-GkNmNfDXVQScKd-s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/0/EAm2BiS9AZZCc1HLIETw/camarasaoluis.png
 2026-12-28|saude|https://f.i.uol.com.br/fotografia/2026/11/06/17940055596aee5a37b4e8e_1794005559_3x2_rt.jpg
 2026-12-28|politica|https://s2-g1.glbimg.com/U_oIS5xzNUk-HxbwQIA2-QFYvlM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/z/A0HFHKTGO1sW44W0pnBQ/foto-0010.jpg.jpeg
+2026-12-28|policial|https://s2-g1.glbimg.com/dMKMPcho4S4y78jYuzUtil8a0Wk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/A/sbWhyJTuSjhMZu4ZaBzQ/suspeitos-ok-mais-um.png
