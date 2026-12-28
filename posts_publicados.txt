@@ -302,3 +302,5 @@ https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/economia-circular-vai-
 economia-circular-vai-integrar-curriculos-da-educacao-profissional
 https://g1.globo.com/fantastico/noticia/2026/12/27/camara-sao-luis-maranhao-folha-paralela-54-milhoes-ficaram-fora-do-portal-da-transparencia.ghtml
 camara-de-sao-luis-tinha-folha-de-pagamento
+https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/envelhecer-com-saude-nao-depende-so-de-escolhas-individuais-diz-especialista-da-oms.shtml
+envelhecer-com-saude-nao-depende-so-de-escolhas
