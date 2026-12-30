@@ -1,4 +1,3 @@
-2026-06-09|economia|https://s2-g1.glbimg.com/E1wdrFOmdr92_HLrVIn4I7FQM14=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/b/B/mHT6XmTS6IhdTDQDmvAA/pexels-karolina-grabowska-4386421.jpg
 2026-06-09|politica|https://s2-g1.glbimg.com/4uXebRPmzh9CSTdn2HnbtQmmbKk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/C/ixeIUPSBeFbVapTsvBig/flavio-vorcaro.jpg
 2026-06-10|economia|https://s2-g1.glbimg.com/XNe-iZGShwcfxKKIu_dUZJjCMZA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/A/W/pNqFkwSSG90RoeSZ80Pg/drf20241217001.jpg
 2026-06-10|politica|https://s2-g1.glbimg.com/_cRBljKgtgH2OO5TpoNEa-Jcp-o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/s/eXwLJ2QmWVeFtDivEA8w/55199249110-8d099d956c-o.jpg
@@ -398,3 +397,4 @@
 2026-12-29|tecnologia|https://s2-g1.glbimg.com/pUmBw3sfwo4uYPDoeK_1Tt23T5c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/w/SB6ZdSTwyMDZO4yehcaA/montagem-horizontal-1280x720px-47-.jpg
 2026-12-29|oportunidades|https://s2-g1.glbimg.com/2iOMsPS30QfRr0lgc5MpdapKmgU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/T/Yo4Bg4SoWJhRhBLuwGyQ/whatsapp-image-2026-02-17-at-15.13.30.jpeg
 2026-12-30|policial|https://s2-g1.glbimg.com/wUpLesCAHLvAjVfgcv7p6iGaDm8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/L/lrYtvrQa2J3lPKSCMKdg/acidente-aconteceu-em-trecho-da-ba-262-no-sudoeste-do-estado.-2026-12-20t120827.730.jpg
+2026-12-30|economia|https://s2-g1.glbimg.com/F3831qCZPYN5kd1ZtBM9tZCRNWM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/m/hjRqvUSDi3CSQ74AYbpg/canva-82-.png
