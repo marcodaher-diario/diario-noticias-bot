@@ -1,4 +1,3 @@
-2026-06-14|economia|https://f.i.uol.com.br/fotografia/2026/06/14/17814498646a2ec4882a83f_1781449864_3x2_md.jpg
 2026-06-14|politica|https://s2-g1.glbimg.com/bQk46W4Q61yyeIvEmSjCMSc9ThE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/U/RO5cXIRbyrnoClLyQqGA/2026-05-29t093129z-833218144-rc2wilaxyi3o-rtrmadp-3-iran-crisis-talks.jpg
 2026-06-15|economia|https://s2-g1.glbimg.com/4SVqnsMzTBZu7-yQve5CPjvAsco=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/D/y/8dMSZZTJObIth6baVP7Q/centro-teresina-1-.jpg
 2026-06-16|politica|https://s2-g1.glbimg.com/hImN0zPdm9DqjzaaEFkkXpipkcc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/m/L/sZuh72TSqFSveHQg6Etg/pia-produto-home-leandro-grandi-ag-vale.jpg
@@ -398,3 +397,4 @@
 2027-01-01|politica|https://s2-g1.glbimg.com/jG-04z3geTLJL8_dlxoPJAS63FM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/4/F/pCQBGuTMmeVKbMKytAyA/4264355-0aa403e0aad2e81.jpg
 2027-01-01|saude|https://images.pexels.com/photos/38976439/pexels-photo-38976439.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
 2027-01-01|tecnologia|https://f.i.uol.com.br/fotografia/2027/01/01/17988350796b380b87b6e27_1798835079_3x2_rt.jpg
+2027-01-02|oportunidades|https://s2-g1.glbimg.com/wlF6NRO7r1gJK0AjDnZ47wPyCV8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/y/H/oAPEYJSaOKLIPDbQ0MHA/hotel-colombo-2024-07-07t114423.976.png
